@@ -1,0 +1,6 @@
+{
+  "name": "GKS Logistics - Gestion des Factures",
+  "description": "Application MVP pour la digitalisation et la gestion de la distribution de factures à Bamako pour Moov Africa Malitel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

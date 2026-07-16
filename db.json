@@ -1,0 +1,1949 @@
+{
+  "zones": [
+    {
+      "id": "z1",
+      "nom": "Zone 1 (Korofina, Djélibougou)",
+      "quartiers": [
+        "Korofina",
+        "Djélibougou"
+      ]
+    },
+    {
+      "id": "z2",
+      "nom": "Zone 2 (Hippodrome, Bagadadji)",
+      "quartiers": [
+        "Hippodrome",
+        "Bagadadji"
+      ]
+    },
+    {
+      "id": "z3",
+      "nom": "Zone 3 (Badalabougou, Centre)",
+      "quartiers": [
+        "Badalabougou",
+        "Centre"
+      ]
+    },
+    {
+      "id": "z4",
+      "nom": "Zone 4 (Hamdallaye, ACI 2000, Lafiabougou)",
+      "quartiers": [
+        "Hamdallaye",
+        "ACI 2000",
+        "Lafiabougou"
+      ]
+    },
+    {
+      "id": "z5",
+      "nom": "Zone 5 (Baco-Djicoroni, Daoudabougou)",
+      "quartiers": [
+        "Baco-Djicoroni",
+        "Daoudabougou"
+      ]
+    },
+    {
+      "id": "z6",
+      "nom": "Zone 6 (Niamakoro, Yirimadio)",
+      "quartiers": [
+        "Niamakoro",
+        "Yirimadio"
+      ]
+    },
+    {
+      "id": "z7",
+      "nom": "Zone 7 (Sébénikoro, Kabala)",
+      "quartiers": [
+        "Sébénikoro",
+        "Kabala"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "nom": "Moussa Keita",
+      "role": "Terrain",
+      "zone_id": "z1",
+      "telephone": "m.keita",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "u2",
+      "nom": "Amadou Diarra",
+      "role": "Terrain",
+      "zone_id": "z1",
+      "telephone": "a.diarra",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "u3",
+      "nom": "Fatoumata Traoré",
+      "role": "Terrain",
+      "zone_id": "z2",
+      "telephone": "f.traore",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "u4",
+      "nom": "Ousmane Coulibaly",
+      "role": "Terrain",
+      "zone_id": "z2",
+      "telephone": "o.coulibaly",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "u5",
+      "nom": "Mariam Diallo",
+      "role": "Terrain",
+      "zone_id": "z3",
+      "telephone": "m.diallo",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "u6",
+      "nom": "Adama Koné",
+      "role": "Terrain",
+      "zone_id": "z3",
+      "telephone": "a.kone",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "u7",
+      "nom": "Bakary Touré",
+      "role": "Terrain",
+      "zone_id": "z4",
+      "telephone": "b.toure",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "u8",
+      "nom": "Awa Sidibé",
+      "role": "Terrain",
+      "zone_id": "z4",
+      "telephone": "a.sidibe",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "u9",
+      "nom": "Seydou Sangaré",
+      "role": "Terrain",
+      "zone_id": "z5",
+      "telephone": "s.sangare",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "u10",
+      "nom": "Sékou Dembélé",
+      "role": "Terrain",
+      "zone_id": "z5",
+      "telephone": "s.dembele",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "u11",
+      "nom": "Oumou Maïga",
+      "role": "Terrain",
+      "zone_id": "z6",
+      "telephone": "o.maiga",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "u12",
+      "nom": "Boubacar Cissé",
+      "role": "Terrain",
+      "zone_id": "z6",
+      "telephone": "b.cisse",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "u13",
+      "nom": "Néné Sow",
+      "role": "Terrain",
+      "zone_id": "z7",
+      "telephone": "n.sow",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "u14",
+      "nom": "Samba Diakité",
+      "role": "Terrain",
+      "zone_id": "z7",
+      "telephone": "s.diakite",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "u15",
+      "nom": "Salif Keita",
+      "role": "Terrain",
+      "zone_id": "z4",
+      "telephone": "salif.k",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "u16",
+      "nom": "Kadiatou Coulibaly",
+      "role": "Terrain",
+      "zone_id": "z5",
+      "telephone": "k.coulibaly",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "u17",
+      "nom": "Abdoulaye Guindo",
+      "role": "Terrain",
+      "zone_id": "z6",
+      "telephone": "a.guindo",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "bo1",
+      "nom": "Aminata Diallo",
+      "role": "Back-Office",
+      "zone_id": null,
+      "telephone": "ami.diallo",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "bo2",
+      "nom": "Cheick Traoré",
+      "role": "Back-Office",
+      "zone_id": null,
+      "telephone": "c.traore",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "bo3",
+      "nom": "Rokiatou Diarra",
+      "role": "Back-Office",
+      "zone_id": null,
+      "telephone": "r.diarra",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    },
+    {
+      "id": "bo4",
+      "nom": "Lamine Koné",
+      "role": "Back-Office",
+      "zone_id": null,
+      "telephone": "l.kone",
+      "passwordHash": "$2b$10$85aCiyct10Reyh2ZwmjFzuZRS6wotRFx9J/QPVTE7MjjCkjmevZQC"
+    }
+  ],
+  "factures": [
+    {
+      "id": "FAC-2026-0001",
+      "numero_appel": "+223 89149321",
+      "nom_client": "Abdoulaye Touré",
+      "zone_id": "z7",
+      "agent_terrain_id": "u13",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-14T11:47:20.603Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Sébénikoro",
+      "rue_porte": "Rue 997, Porte 71",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-14T11:47:20.603Z",
+          "agent_nom": "Néné Sow",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0002",
+      "numero_appel": "+223 70549866",
+      "nom_client": "Fatoumata Soucko",
+      "zone_id": "z4",
+      "agent_terrain_id": "u8",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-11T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Hamdallaye",
+      "rue_porte": "Rue 148, Porte 66",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-11T11:47:20.604Z",
+          "agent_nom": "Awa Sidibé",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0003",
+      "numero_appel": "+223 85268173",
+      "nom_client": "Mamadou Bagayoko",
+      "zone_id": "z1",
+      "agent_terrain_id": "u1",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-11T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Djélibougou",
+      "rue_porte": "Rue 700, Porte 31",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-11T11:47:20.604Z",
+          "agent_nom": "Moussa Keita",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0004",
+      "numero_appel": "+223 72285290",
+      "nom_client": "Mariam Cissé",
+      "zone_id": "z3",
+      "agent_terrain_id": "u6",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-16T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Badalabougou",
+      "rue_porte": "Rue 998, Porte 66",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-16T11:47:20.604Z",
+          "agent_nom": "Adama Koné",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0005",
+      "numero_appel": "+223 70869074",
+      "nom_client": "Ousmane Niang",
+      "zone_id": "z4",
+      "agent_terrain_id": "u15",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-16T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "ACI 2000",
+      "rue_porte": "Rue 903, Porte 80",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-16T11:47:20.604Z",
+          "agent_nom": "Salif Keita",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0006",
+      "numero_appel": "+223 83225204",
+      "nom_client": "Aïssata Sissoko",
+      "zone_id": "z5",
+      "agent_terrain_id": "u10",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-13T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Baco-Djicoroni",
+      "rue_porte": "Rue 157, Porte 42",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.604Z",
+          "agent_nom": "Sékou Dembélé",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0007",
+      "numero_appel": "+223 82813678",
+      "nom_client": "Ibrahim Maïga",
+      "zone_id": "z4",
+      "agent_terrain_id": "u15",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-15T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "ACI 2000",
+      "rue_porte": "Rue 308, Porte 95",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-15T11:47:20.604Z",
+          "agent_nom": "Salif Keita",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0008",
+      "numero_appel": "+223 80794638",
+      "nom_client": "Kadidia Sangaré",
+      "zone_id": "z1",
+      "agent_terrain_id": "u2",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-16T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Korofina",
+      "rue_porte": "Rue 175, Porte 8",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-16T11:47:20.604Z",
+          "agent_nom": "Amadou Diarra",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0009",
+      "numero_appel": "+223 85988418",
+      "nom_client": "Cheick Tidiane",
+      "zone_id": "z1",
+      "agent_terrain_id": "u1",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-15T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Djélibougou",
+      "rue_porte": "Rue 908, Porte 77",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-15T11:47:20.604Z",
+          "agent_nom": "Moussa Keita",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0010",
+      "numero_appel": "+223 77734835",
+      "nom_client": "Fanta Dembélé",
+      "zone_id": "z6",
+      "agent_terrain_id": "u17",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-11T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Niamakoro",
+      "rue_porte": "Rue 130, Porte 18",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-11T11:47:20.604Z",
+          "agent_nom": "Abdoulaye Guindo",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0011",
+      "numero_appel": "+223 83608931",
+      "nom_client": "Seydou Goïta",
+      "zone_id": "z2",
+      "agent_terrain_id": "u3",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-12T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Bagadadji",
+      "rue_porte": "Rue 653, Porte 56",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-12T11:47:20.604Z",
+          "agent_nom": "Fatoumata Traoré",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0012",
+      "numero_appel": "+223 79700478",
+      "nom_client": "Ramata Diakité",
+      "zone_id": "z5",
+      "agent_terrain_id": "u9",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-11T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Daoudabougou",
+      "rue_porte": "Rue 926, Porte 12",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-11T11:47:20.604Z",
+          "agent_nom": "Seydou Sangaré",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0013",
+      "numero_appel": "+223 84791367",
+      "nom_client": "Boubacar Danté",
+      "zone_id": "z4",
+      "agent_terrain_id": "u15",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-11T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "ACI 2000",
+      "rue_porte": "Rue 727, Porte 93",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-11T11:47:20.604Z",
+          "agent_nom": "Salif Keita",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0014",
+      "numero_appel": "+223 74531589",
+      "nom_client": "Safiatou Barry",
+      "zone_id": "z4",
+      "agent_terrain_id": "u8",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-11T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Lafiabougou",
+      "rue_porte": "Rue 329, Porte 88",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-11T11:47:20.604Z",
+          "agent_nom": "Awa Sidibé",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0015",
+      "numero_appel": "+223 82871051",
+      "nom_client": "Sékou Koïta",
+      "zone_id": "z6",
+      "agent_terrain_id": "u11",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-14T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Niamakoro",
+      "rue_porte": "Rue 133, Porte 98",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-14T11:47:20.604Z",
+          "agent_nom": "Oumou Maïga",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0016",
+      "numero_appel": "+223 77792437",
+      "nom_client": "Adama Camara",
+      "zone_id": "z2",
+      "agent_terrain_id": "u4",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-15T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Bagadadji",
+      "rue_porte": "Rue 653, Porte 89",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-15T11:47:20.604Z",
+          "agent_nom": "Ousmane Coulibaly",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0017",
+      "numero_appel": "+223 79497180",
+      "nom_client": "N'Faly Kouyaté",
+      "zone_id": "z1",
+      "agent_terrain_id": "u2",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-11T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Djélibougou",
+      "rue_porte": "Rue 326, Porte 3",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-11T11:47:20.604Z",
+          "agent_nom": "Amadou Diarra",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0018",
+      "numero_appel": "+223 76990198",
+      "nom_client": "Rokiatou Sidibé",
+      "zone_id": "z2",
+      "agent_terrain_id": "u4",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-13T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Bagadadji",
+      "rue_porte": "Rue 334, Porte 47",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.604Z",
+          "agent_nom": "Ousmane Coulibaly",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0019",
+      "numero_appel": "+223 84636192",
+      "nom_client": "Alassane Outtara",
+      "zone_id": "z2",
+      "agent_terrain_id": "u4",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-16T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Hippodrome",
+      "rue_porte": "Rue 840, Porte 38",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-16T11:47:20.604Z",
+          "agent_nom": "Ousmane Coulibaly",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0020",
+      "numero_appel": "+223 84850638",
+      "nom_client": "Oumou Sylla",
+      "zone_id": "z4",
+      "agent_terrain_id": "u8",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-15T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Hamdallaye",
+      "rue_porte": "Rue 815, Porte 29",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-15T11:47:20.604Z",
+          "agent_nom": "Awa Sidibé",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0021",
+      "numero_appel": "+223 74666459",
+      "nom_client": "Moussa Tolo",
+      "zone_id": "z2",
+      "agent_terrain_id": "u3",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-13T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Hippodrome",
+      "rue_porte": "Rue 120, Porte 79",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.604Z",
+          "agent_nom": "Fatoumata Traoré",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0022",
+      "numero_appel": "+223 79743805",
+      "nom_client": "Kadiatou N'Diaye",
+      "zone_id": "z1",
+      "agent_terrain_id": "u1",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-13T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Korofina",
+      "rue_porte": "Rue 373, Porte 11",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.604Z",
+          "agent_nom": "Moussa Keita",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0023",
+      "numero_appel": "+223 75375018",
+      "nom_client": "Oumar Mariko",
+      "zone_id": "z2",
+      "agent_terrain_id": "u3",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-15T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Bagadadji",
+      "rue_porte": "Rue 401, Porte 7",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-15T11:47:20.604Z",
+          "agent_nom": "Fatoumata Traoré",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0024",
+      "numero_appel": "+223 86654087",
+      "nom_client": "Djénébou Diallo",
+      "zone_id": "z2",
+      "agent_terrain_id": "u4",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-11T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Hippodrome",
+      "rue_porte": "Rue 443, Porte 11",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-11T11:47:20.604Z",
+          "agent_nom": "Ousmane Coulibaly",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0025",
+      "numero_appel": "+223 76688512",
+      "nom_client": "Souleymane Konaté",
+      "zone_id": "z5",
+      "agent_terrain_id": "u10",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-14T11:47:20.604Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Daoudabougou",
+      "rue_porte": "Rue 143, Porte 83",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-14T11:47:20.604Z",
+          "agent_nom": "Sékou Dembélé",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0026",
+      "numero_appel": "+223 74295917",
+      "nom_client": "Saliou Bah",
+      "zone_id": "z7",
+      "agent_terrain_id": "u14",
+      "statut_distribution": "Adresse Incomplète",
+      "date_distribution": null,
+      "commentaire_terrain": "Numéro de porte manquant dans la rue.",
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": "Hamdallaye ACI 2000, Rue 412, Porte 15 (Précisé par téléphone)",
+      "quartier": "Kabala",
+      "rue_porte": "Rue 117, Porte 43",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.604Z",
+          "agent_nom": "Samba Diakité",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Adresse Incomplète",
+          "commentaire": "Numéro de porte manquant dans la rue."
+        },
+        {
+          "date": "2026-07-15T11:47:20.605Z",
+          "agent_nom": "Cheick Traoré",
+          "agent_role": "Back-Office",
+          "statut_precedent": "A Traiter",
+          "statut_nouveau": "Corrigé",
+          "commentaire": "Adresse corrigée : Hamdallaye ACI 2000, Rue 412, Porte 15 (Précisé par téléphone)"
+        },
+        {
+          "date": "2026-07-15T11:47:20.605Z",
+          "agent_nom": "Cheick Traoré",
+          "agent_role": "Back-Office",
+          "statut_precedent": "Adresse Incomplète",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Remise en distribution suite à la correction d'adresse."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0027",
+      "numero_appel": "+223 74926895",
+      "nom_client": "Aminata Togola",
+      "zone_id": "z1",
+      "agent_terrain_id": "u1",
+      "statut_distribution": "Client Inconnu",
+      "date_distribution": null,
+      "commentaire_terrain": "Erreur de nom apparente sur la facture.",
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Retour Définitif",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Korofina",
+      "rue_porte": "Rue 321, Porte 61",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.605Z",
+          "agent_nom": "Moussa Keita",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Client Inconnu",
+          "commentaire": "Erreur de nom apparente sur la facture."
+        },
+        {
+          "date": "2026-07-15T11:47:20.605Z",
+          "agent_nom": "Rokiatou Diarra",
+          "agent_role": "Back-Office",
+          "statut_precedent": "A Traiter",
+          "statut_nouveau": "Retour Définitif",
+          "commentaire": "Clôture définitive du dossier de distribution sans succès possible."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0028",
+      "numero_appel": "+223 73410019",
+      "nom_client": "Modibo Keita",
+      "zone_id": "z6",
+      "agent_terrain_id": "u11",
+      "statut_distribution": "Absent",
+      "date_distribution": null,
+      "commentaire_terrain": "Client appelé, injoignable après 3 tentatives.",
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "A Traiter",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Niamakoro",
+      "rue_porte": "Rue 410, Porte 75",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.605Z",
+          "agent_nom": "Oumou Maïga",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Absent",
+          "commentaire": "Client appelé, injoignable après 3 tentatives."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0029",
+      "numero_appel": "+223 88898070",
+      "nom_client": "Habibatou Gakou",
+      "zone_id": "z5",
+      "agent_terrain_id": "u9",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-16T11:47:20.605Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Baco-Djicoroni",
+      "rue_porte": "Rue 256, Porte 69",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-16T11:47:20.605Z",
+          "agent_nom": "Seydou Sangaré",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0030",
+      "numero_appel": "+223 76298238",
+      "nom_client": "Amadou Tall",
+      "zone_id": "z1",
+      "agent_terrain_id": "u2",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-15T11:47:20.605Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Djélibougou",
+      "rue_porte": "Rue 984, Porte 83",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-15T11:47:20.605Z",
+          "agent_nom": "Amadou Diarra",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0031",
+      "numero_appel": "+223 81480020",
+      "nom_client": "Zeinabou Sacko",
+      "zone_id": "z3",
+      "agent_terrain_id": "u6",
+      "statut_distribution": "Client Inconnu",
+      "date_distribution": null,
+      "commentaire_terrain": "Erreur de nom apparente sur la facture.",
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Retour Définitif",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Centre",
+      "rue_porte": "Rue 967, Porte 68",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.605Z",
+          "agent_nom": "Adama Koné",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Client Inconnu",
+          "commentaire": "Erreur de nom apparente sur la facture."
+        },
+        {
+          "date": "2026-07-15T11:47:20.605Z",
+          "agent_nom": "Rokiatou Diarra",
+          "agent_role": "Back-Office",
+          "statut_precedent": "A Traiter",
+          "statut_nouveau": "Retour Définitif",
+          "commentaire": "Clôture définitive du dossier de distribution sans succès possible."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0032",
+      "numero_appel": "+223 76800151",
+      "nom_client": "Lamine Doumbia",
+      "zone_id": "z5",
+      "agent_terrain_id": "u10",
+      "statut_distribution": "A Livrer",
+      "date_distribution": null,
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "A Traiter",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Baco-Djicoroni",
+      "rue_porte": "Rue 630, Porte 89",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0033",
+      "numero_appel": "+223 75149131",
+      "nom_client": "Tenin Sanogo",
+      "zone_id": "z2",
+      "agent_terrain_id": "u4",
+      "statut_distribution": "A Livrer",
+      "date_distribution": null,
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "A Traiter",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Bagadadji",
+      "rue_porte": "Rue 924, Porte 53",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0034",
+      "numero_appel": "+223 80495510",
+      "nom_client": "Drissa Coulibaly",
+      "zone_id": "z6",
+      "agent_terrain_id": "u11",
+      "statut_distribution": "Déménagement",
+      "date_distribution": null,
+      "commentaire_terrain": "Les nouveaux voisins indiquent que le client est parti à Kati.",
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Retour Définitif",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Yirimadio",
+      "rue_porte": "Rue 789, Porte 10",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.605Z",
+          "agent_nom": "Oumou Maïga",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Déménagement",
+          "commentaire": "Les nouveaux voisins indiquent que le client est parti à Kati."
+        },
+        {
+          "date": "2026-07-15T11:47:20.605Z",
+          "agent_nom": "Rokiatou Diarra",
+          "agent_role": "Back-Office",
+          "statut_precedent": "A Traiter",
+          "statut_nouveau": "Retour Définitif",
+          "commentaire": "Clôture définitive du dossier de distribution sans succès possible."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0035",
+      "numero_appel": "+223 85045674",
+      "nom_client": "Binta Sissoko",
+      "zone_id": "z6",
+      "agent_terrain_id": "u17",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-12T11:47:20.605Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Yirimadio",
+      "rue_porte": "Rue 638, Porte 43",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-12T11:47:20.605Z",
+          "agent_nom": "Abdoulaye Guindo",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0036",
+      "numero_appel": "+223 79203900",
+      "nom_client": "Hamidou Maïga",
+      "zone_id": "z7",
+      "agent_terrain_id": "u14",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-14T11:47:20.605Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Sébénikoro",
+      "rue_porte": "Rue 918, Porte 17",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-14T11:47:20.605Z",
+          "agent_nom": "Samba Diakité",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0037",
+      "numero_appel": "+223 80942303",
+      "nom_client": "Assitan Diarra",
+      "zone_id": "z6",
+      "agent_terrain_id": "u17",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-13T11:47:20.605Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Yirimadio",
+      "rue_porte": "Rue 644, Porte 98",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.605Z",
+          "agent_nom": "Abdoulaye Guindo",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0038",
+      "numero_appel": "+223 75139106",
+      "nom_client": "Yacouba Traoré",
+      "zone_id": "z3",
+      "agent_terrain_id": "u6",
+      "statut_distribution": "Adresse Introuvable",
+      "date_distribution": null,
+      "commentaire_terrain": "Aucune indication, personne ne connaît le client dans la rue.",
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "A Traiter",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Badalabougou",
+      "rue_porte": "Rue 874, Porte 79",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.605Z",
+          "agent_nom": "Adama Koné",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Adresse Introuvable",
+          "commentaire": "Aucune indication, personne ne connaît le client dans la rue."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0039",
+      "numero_appel": "+223 71465316",
+      "nom_client": "Fousseyni Koné",
+      "zone_id": "z3",
+      "agent_terrain_id": "u5",
+      "statut_distribution": "A Livrer",
+      "date_distribution": null,
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "A Traiter",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Centre",
+      "rue_porte": "Rue 833, Porte 54",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0040",
+      "numero_appel": "+223 70763458",
+      "nom_client": "Adiaratou Sow",
+      "zone_id": "z3",
+      "agent_terrain_id": "u6",
+      "statut_distribution": "A Livrer",
+      "date_distribution": null,
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "A Traiter",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Centre",
+      "rue_porte": "Rue 477, Porte 96",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0041",
+      "numero_appel": "+223 79706095",
+      "nom_client": "Youssouf Sidibé",
+      "zone_id": "z2",
+      "agent_terrain_id": "u4",
+      "statut_distribution": "Client Inconnu",
+      "date_distribution": null,
+      "commentaire_terrain": "Erreur de nom apparente sur la facture.",
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Retour Définitif",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Bagadadji",
+      "rue_porte": "Rue 555, Porte 58",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.605Z",
+          "agent_nom": "Ousmane Coulibaly",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Client Inconnu",
+          "commentaire": "Erreur de nom apparente sur la facture."
+        },
+        {
+          "date": "2026-07-15T11:47:20.605Z",
+          "agent_nom": "Rokiatou Diarra",
+          "agent_role": "Back-Office",
+          "statut_precedent": "A Traiter",
+          "statut_nouveau": "Retour Définitif",
+          "commentaire": "Clôture définitive du dossier de distribution sans succès possible."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0042",
+      "numero_appel": "+223 71932693",
+      "nom_client": "Hawa Diakité",
+      "zone_id": "z3",
+      "agent_terrain_id": "u6",
+      "statut_distribution": "Absent",
+      "date_distribution": null,
+      "commentaire_terrain": "Client appelé, injoignable après 3 tentatives.",
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "En Cours",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Badalabougou",
+      "rue_porte": "Rue 590, Porte 94",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.605Z",
+          "agent_nom": "Adama Koné",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Absent",
+          "commentaire": "Client appelé, injoignable après 3 tentatives."
+        },
+        {
+          "date": "2026-07-14T11:47:20.605Z",
+          "agent_nom": "Aminata Diallo",
+          "agent_role": "Back-Office",
+          "statut_precedent": "A Traiter",
+          "statut_nouveau": "En Cours",
+          "commentaire": "Dossier ouvert en traitement BO. Recherche d'informations en cours."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0043",
+      "numero_appel": "+223 75927257",
+      "nom_client": "Issa Diallo",
+      "zone_id": "z4",
+      "agent_terrain_id": "u15",
+      "statut_distribution": "A Livrer",
+      "date_distribution": null,
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "A Traiter",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Hamdallaye",
+      "rue_porte": "Rue 191, Porte 49",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0044",
+      "numero_appel": "+223 75748004",
+      "nom_client": "Korotoumou Camara",
+      "zone_id": "z7",
+      "agent_terrain_id": "u13",
+      "statut_distribution": "Refus",
+      "date_distribution": null,
+      "commentaire_terrain": "Le client refuse de réceptionner la facture sans explications.",
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Retour Définitif",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Kabala",
+      "rue_porte": "Rue 119, Porte 90",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.605Z",
+          "agent_nom": "Néné Sow",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Refus",
+          "commentaire": "Le client refuse de réceptionner la facture sans explications."
+        },
+        {
+          "date": "2026-07-15T11:47:20.605Z",
+          "agent_nom": "Rokiatou Diarra",
+          "agent_role": "Back-Office",
+          "statut_precedent": "A Traiter",
+          "statut_nouveau": "Retour Définitif",
+          "commentaire": "Clôture définitive du dossier de distribution sans succès possible."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0045",
+      "numero_appel": "+223 79015008",
+      "nom_client": "Aboubacar Cissé",
+      "zone_id": "z2",
+      "agent_terrain_id": "u4",
+      "statut_distribution": "Adresse Introuvable",
+      "date_distribution": null,
+      "commentaire_terrain": "Aucune indication, personne ne connaît le client dans la rue.",
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "A Traiter",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Hippodrome",
+      "rue_porte": "Rue 576, Porte 36",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.605Z",
+          "agent_nom": "Ousmane Coulibaly",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Adresse Introuvable",
+          "commentaire": "Aucune indication, personne ne connaît le client dans la rue."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0046",
+      "numero_appel": "+223 82698000",
+      "nom_client": "Salimata Touré",
+      "zone_id": "z1",
+      "agent_terrain_id": "u2",
+      "statut_distribution": "Adresse Introuvable",
+      "date_distribution": null,
+      "commentaire_terrain": "Aucune indication, personne ne connaît le client dans la rue.",
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "En Cours",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Djélibougou",
+      "rue_porte": "Rue 928, Porte 13",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.605Z",
+          "agent_nom": "Amadou Diarra",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Adresse Introuvable",
+          "commentaire": "Aucune indication, personne ne connaît le client dans la rue."
+        },
+        {
+          "date": "2026-07-14T11:47:20.605Z",
+          "agent_nom": "Aminata Diallo",
+          "agent_role": "Back-Office",
+          "statut_precedent": "A Traiter",
+          "statut_nouveau": "En Cours",
+          "commentaire": "Dossier ouvert en traitement BO. Recherche d'informations en cours."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0047",
+      "numero_appel": "+223 73825448",
+      "nom_client": "Karim Dembélé",
+      "zone_id": "z7",
+      "agent_terrain_id": "u13",
+      "statut_distribution": "Adresse Introuvable",
+      "date_distribution": null,
+      "commentaire_terrain": "Aucune indication, personne ne connaît le client dans la rue.",
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "A Traiter",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Kabala",
+      "rue_porte": "Rue 366, Porte 8",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-13T11:47:20.605Z",
+          "agent_nom": "Néné Sow",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Adresse Introuvable",
+          "commentaire": "Aucune indication, personne ne connaît le client dans la rue."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0048",
+      "numero_appel": "+223 80879934",
+      "nom_client": "Chata Keita",
+      "zone_id": "z3",
+      "agent_terrain_id": "u5",
+      "statut_distribution": "A Livrer",
+      "date_distribution": null,
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "A Traiter",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Badalabougou",
+      "rue_porte": "Rue 360, Porte 67",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0049",
+      "numero_appel": "+223 78267440",
+      "nom_client": "Ousmane Sangaré",
+      "zone_id": "z3",
+      "agent_terrain_id": "u5",
+      "statut_distribution": "Distribué",
+      "date_distribution": "2026-07-12T11:47:20.605Z",
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "Corrigé",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Badalabougou",
+      "rue_porte": "Rue 283, Porte 92",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        },
+        {
+          "date": "2026-07-12T11:47:20.605Z",
+          "agent_nom": "Mariam Diallo",
+          "agent_role": "Terrain",
+          "statut_precedent": "A Livrer",
+          "statut_nouveau": "Distribué",
+          "commentaire": "Facture remise avec succès en main propre au client."
+        }
+      ]
+    },
+    {
+      "id": "FAC-2026-0050",
+      "numero_appel": "+223 87097842",
+      "nom_client": "Fatoumata B. Diallo",
+      "zone_id": "z4",
+      "agent_terrain_id": "u15",
+      "statut_distribution": "A Livrer",
+      "date_distribution": null,
+      "commentaire_terrain": null,
+      "date_creation": "2026-07-09T11:47:20.603Z",
+      "statut_correction_bo": "A Traiter",
+      "nouvelle_adresse_bo": null,
+      "quartier": "Hamdallaye",
+      "rue_porte": "Rue 108, Porte 75",
+      "periode_facture": "Juin 2026",
+      "history": [
+        {
+          "date": "2026-07-09T11:47:20.603Z",
+          "agent_nom": "Système",
+          "agent_role": "Système",
+          "statut_precedent": "Néant (Création)",
+          "statut_nouveau": "A Livrer",
+          "commentaire": "Facture importée dans la base de données de distribution."
+        }
+      ]
+    }
+  ]
+}
